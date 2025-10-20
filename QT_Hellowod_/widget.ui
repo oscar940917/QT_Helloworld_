@@ -24,7 +24,7 @@
    <item>
     <widget class="QPushButton" name="pushButton_2">
      <property name="text">
-      <string>Helloworld</string>
+      <string>這是分支不適main</string>
      </property>
     </widget>
    </item>
